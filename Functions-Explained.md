@@ -1,6 +1,6 @@
 # Table of contents
-1. [m Struct](#introduction)
-2. [s Struct](#paragraph1)
+1. [m : the metafile Struct](#introduction)
+2. [s : the spike Struct](#paragraph1)
     1. [clusters](#subparagraph1)
 3. [_wrapper](#paragraph2)
 
